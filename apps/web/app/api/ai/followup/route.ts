@@ -21,9 +21,10 @@ export async function POST(req: Request) {
 
   const result = streamText({
     model: aiModel,
+    providerOptions: { openai: { reasoningEffort: "minimal" } },
     system: FOLLOWUP_SYSTEM_PROMPT,
     prompt: `Original question: "${question}"\nTheir answer: "${answer}"\n\nAsk one follow-up question:`,
-    maxOutputTokens: 100,
+    maxOutputTokens: 1024,
   });
 
   return result.toTextStreamResponse();

@@ -87,6 +87,7 @@ export async function POST(req: Request) {
   try {
     const { object } = await generateObject({
       model: aiModel,
+      providerOptions: { openai: { reasoningEffort: "minimal" } },
       schema: generatedFormSchema,
       system: GENERATE_SYSTEM_PROMPT,
       prompt: `Create a form for: ${parsed.data.prompt}\n\nGenerate 5–8 well-chosen fields.`,

@@ -37,9 +37,10 @@ export async function POST(req: Request) {
 
   const result = streamText({
     model: aiModel,
+    providerOptions: { openai: { reasoningEffort: "minimal" } },
     system: SUMMARY_SYSTEM_PROMPT,
     prompt,
-    maxOutputTokens: 600,
+    maxOutputTokens: 2048,
   });
 
   return result.toTextStreamResponse();
