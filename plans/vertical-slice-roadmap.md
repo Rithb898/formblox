@@ -69,7 +69,7 @@ Turborepo + auth. Done.
   - Visibility toggle pill in editor topbar (orange = public, grey = unlisted), click to toggle
   - `/explore` — bento grid, matches dashboard aesthetic, spotlight hover, skeleton loading, empty state
   - Explore link in landing navbar
-- **Demo credentials:** `rithb8981@gmail.com` / `Rithb@8981`
+- **Demo credentials:** `rithb8981@gmail.com` / `$DEMO_PASSWORD`
 - README rewritten with setup, stack, seeded data table, API docs link, scripts
 - ✅ Submittable — judge-ready
 
@@ -125,7 +125,7 @@ Turborepo + auth. Done.
 
 - [ ] Public GitHub repo
 - [ ] Deployed project link
-- [ ] Demo credentials (`rithb8981@gmail.com` / `Rithb@8981`)
+- [ ] Demo credentials (`rithb8981@gmail.com` / `$DEMO_PASSWORD`)
 - [ ] API documentation link (Scalar at `/docs`)
 - [ ] README with setup + stack + credentials
 - [ ] 3+ themed seeded forms with responses

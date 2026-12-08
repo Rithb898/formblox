@@ -17,7 +17,8 @@ import {
 import { eq, and } from "drizzle-orm";
 
 const DEMO_EMAIL = "rithb8981@gmail.com";
-const DEMO_PASSWORD = "Rithb@8981";
+const DEMO_PASSWORD = process.env.DEMO_PASSWORD ?? "";
+if (!DEMO_PASSWORD) throw new Error("Set DEMO_PASSWORD before seeding");
 const DEMO_NAME = "Rith B";
 
 // ─── helpers ───────────────────────────────────────────────────────────────

@@ -10,7 +10,7 @@ A production-style Typeform-alternative built with Turborepo, tRPC, Zod, Drizzle
 | ----------------- | -------------------------------------------------------- |
 | **Live URL**      | _(add deployed URL here)_                                |
 | **Demo email**    | `rithb8981@gmail.com`                                    |
-| **Demo password** | `Rithb@8981`                                             |
+| **Demo password** | set via `DEMO_PASSWORD`                                             |
 | **Explore page**  | `/explore` — 3 themed public forms with seeded responses |
 | **API docs**      | `/docs` (Scalar)                                         |
 
